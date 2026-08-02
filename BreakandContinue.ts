@@ -18,6 +18,7 @@ if(x==3 || x==5 || x==7)
     continue
 }
 console.log(x)
+console.log("akash")
 
 
 }

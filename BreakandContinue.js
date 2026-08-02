@@ -10,4 +10,5 @@ for (let x = 1; x <= 10; x++) {
         continue;
     }
     console.log(x);
+    console.log("akash kumar reddy")
 }
