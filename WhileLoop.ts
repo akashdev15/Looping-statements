@@ -1,4 +1,4 @@
-/*
+
 
 
 let i:number=2;
@@ -17,9 +17,8 @@ while(x<=10)
     x+2==0
 }
 
-*/
 
-/*
+
 let y:number=1
 
 while(y<=10)
@@ -34,5 +33,5 @@ while(y<=10)
 }
 
 
-*/
+
 
